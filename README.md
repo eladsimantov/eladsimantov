@@ -50,7 +50,7 @@ I build on the **law of intersegmental coordination**, a fundamental concept in 
 ### Contact
 Feel free to reach out:
 - 📧 Email: [Contact](mailto:contact@elad.simplelogin.com)
-- 💼 LinkedIn: [My Profile](https://www.linkedin.com/in/elad-siman-tov/)
+- 💼 LinkedIn: [My Profile](https://www.linkedin.com/in/eladsimantov/)
 - 📝 Personal Website: [My Website](https://eladsimantov.github.io/)
 - 🎓 Google Scholar: [My Profile](https://scholar.google.com/citations?user=LD-2bi8AAAAJ)
 - 🆔 ORCID: [0009-0009-9538-1320](https://orcid.org/0009-0009-9538-1320)
